@@ -108,9 +108,9 @@ public:
 	std::string ToString() const;
 
 private:
-	void destroy() throw();
+	void destroy()/* throw()*/;
 	Value& copy(Value const& in);
-	void plaincopy(Value const& in) throw();
+	void plaincopy(Value const& in)/* throw()*/;
 	void set_hex(std::string const& in);
 	void set_int(std::string const&in);
 	void set_bool(std::string const& in);

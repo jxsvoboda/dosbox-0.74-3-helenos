@@ -973,11 +973,11 @@ void DOS_Shell::CMD_SUBST (char * args) {
 		this->ParseLine(mountstring);
 	}
 	catch(int a){
-		if(a == 0) {
+//		if(a == 0) {
 			WriteOut(MSG_Get("SHELL_CMD_SUBST_FAILURE"));
-		} else {
-		       	WriteOut(MSG_Get("SHELL_CMD_SUBST_NO_REMOVE"));
-		}
+//		} else {
+//		       	WriteOut(MSG_Get("SHELL_CMD_SUBST_NO_REMOVE"));
+//		}
 		return;
 	}
 	catch(...) {		//dynamic cast failed =>so no localdrive

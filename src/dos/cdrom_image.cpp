@@ -19,7 +19,7 @@
 /* $Id: cdrom_image.cpp,v 1.24 2009-03-19 20:45:42 c2woody Exp $ */
 
 #include <cctype>
-#include <cmath>
+//#include <cmath>
 #include <cstdio>
 #include <fstream>
 #include <iostream>
@@ -33,6 +33,7 @@
 #include "support.h"
 #include "setup.h"
 
+#define WIN32
 #if !defined(WIN32)
 #include <libgen.h>
 #else

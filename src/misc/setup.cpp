@@ -32,7 +32,7 @@
 
 using namespace std;
 static std::string current_config_dir; // Set by parseconfigfile so Prop_path can use it to construct the realpath
-void Value::destroy() throw(){
+void Value::destroy() /*throw()*/{
 	if (type == V_STRING) delete _string;
 }
 
@@ -45,7 +45,7 @@ Value& Value::copy(Value const& in) {
 	return *this;
 }
 
-void Value::plaincopy(Value const& in) throw(){
+void Value::plaincopy(Value const& in) /*throw()*/{
 	type = in.type;
 	_int = in._int;
 	_double = in._double;
@@ -814,7 +814,7 @@ bool Config::ParseConfigFile(char const * const configfilename){
 			try {
 				if(currentsection) currentsection->HandleInputline(gegevens);
 			} catch(const char* message) {
-				message=0;
+				//message=0;
 				//EXIT with message
 			}
 			break;

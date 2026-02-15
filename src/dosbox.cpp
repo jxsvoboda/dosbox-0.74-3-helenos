@@ -47,6 +47,9 @@ Config * control;
 MachineType machine;
 SVGACards svgaCard;
 
+// XXX Just a workaround for HelenOS build failure
+void *__dso_handle = 0;
+
 /* The whole load of startups for all the subfunctions */
 void MSG_Init(Section_prop *);
 void LOG_StartUp(void);
